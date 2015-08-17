@@ -1,8 +1,6 @@
 # Recipe
-     D 
     GGG
        
-    D - Diamond
     G - Gold Ingot
 
 # Uses
